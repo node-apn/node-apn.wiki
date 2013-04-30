@@ -17,3 +17,4 @@ pushd|<a href="https://github.com/rs/pushd" target="_blank"><img src="http://upl
 
 Company|Link|Notes
 -------|----|-----
+Microsoft|<a href="http://www.windowsazure.com/en-us/home/scenarios/mobile-services/" target="_blank"><img src="http://upload.wikimedia.org/wikipedia/commons/thumb/2/25/External.svg/600px-External.svg.png" width="12px" height="12px"/>&nbsp;Windows Azure Mobile Services</a>|Uses node-apn to enable sending push notifications from a Mobile Services hosted backend.

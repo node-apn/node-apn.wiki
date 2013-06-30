@@ -25,7 +25,7 @@ A [[Quick Start]] introduction to using node-apn.
 
 Join the [node-apn Google group][googlegroup] to talk about the module including problems and ideas you may have.
 
-* [[List of Projects, Applications and Companies Using Node-apn]]
+* [[Projects, Applications, and Companies Using node-apn]]
 
 ## Resources
 

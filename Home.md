@@ -21,6 +21,10 @@ Via [npm][]:
 
 A [[Quick Start]] introduction to using node-apn.
 
+## Preparing Certificates
+
+[[Preparing Certificates]] gives information on converting the certificate provided by Apple, and your private key into the correct format for node-apn to use
+
 ## Users
 
 Join the [node-apn Google group][googlegroup] to talk about the module including problems and ideas you may have.

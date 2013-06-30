@@ -1,5 +1,3 @@
-## Quick Start
-
 This is intended as a brief introduction, please refer to the documentation in `doc/` for more details.
 
 ### Load in the module

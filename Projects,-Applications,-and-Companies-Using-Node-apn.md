@@ -12,9 +12,12 @@ Twitterrific|<a href="http://twitterrific.com/ios" target="_blank"><img src="htt
 Project|Link|Notes
 -------|----|-----
 pushd|<a href="https://github.com/rs/pushd" target="_blank"><img src="http://upload.wikimedia.org/wikipedia/commons/thumb/2/25/External.svg/600px-External.svg.png" width="12px" height="12px"/>&nbsp;github.com/rs/pushd</a>|Blazing fast multi-protocol mobile and web push notification service.
+push-notify|<a href="https://github.com/neoziro/push-notify" target="_blank"><img src="http://upload.wikimedia.org/wikipedia/commons/thumb/2/25/External.svg/600px-External.svg.png" width="12px" height="12px"/>&nbsp;github.com/neoziro/push-notify</a>|Easily send notifications over multiple protocols (apn, c2dm, mpns).
+
 
 ## Companies
 
 Company|Link|Notes
 -------|----|-----
 Microsoft|<a href="http://www.windowsazure.com/en-us/home/scenarios/mobile-services/" target="_blank"><img src="http://upload.wikimedia.org/wikipedia/commons/thumb/2/25/External.svg/600px-External.svg.png" width="12px" height="12px"/>&nbsp;Windows Azure Mobile Services</a>|Uses node-apn to enable sending push notifications from a Mobile Services hosted backend.
+Le Monde|<a href="http://www.lemonde.fr/iphone/" target="_blank"><img src="http://upload.wikimedia.org/wikipedia/commons/thumb/2/25/External.svg/600px-External.svg.png" width="12px" height="12px"/>&nbsp; Le Monde iPhone App</a>|Le Monde delivers realtime news alerts, throughout the day, powered by node-apn.

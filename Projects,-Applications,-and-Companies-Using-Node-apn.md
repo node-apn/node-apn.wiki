@@ -19,5 +19,5 @@ push-notify|<a href="https://github.com/neoziro/push-notify" target="_blank"><im
 
 Company|Link|Notes
 -------|----|-----
-Microsoft|<a href="http://www.windowsazure.com/en-us/home/scenarios/mobile-services/" target="_blank"><img src="http://upload.wikimedia.org/wikipedia/commons/thumb/2/25/External.svg/600px-External.svg.png" width="12px" height="12px"/>&nbsp;Windows Azure Mobile Services</a>|Uses node-apn to enable sending push notifications from a Mobile Services hosted backend.
+Microsoft|<a href="http://www.windowsazure.com/en-us/home/scenarios/mobile-services/" target="_blank"><img src="http://upload.wikimedia.org/wikipedia/commons/thumb/2/25/External.svg/600px-External.svg.png" width="12px" height="12px"/>&nbsp;Azure Mobile Services</a>|Uses node-apn to enable sending push notifications from a Mobile Services hosted backend.
 Le Monde|<a href="http://www.lemonde.fr/iphone/" target="_blank"><img src="http://upload.wikimedia.org/wikipedia/commons/thumb/2/25/External.svg/600px-External.svg.png" width="12px" height="12px"/>&nbsp; Le Monde iPhone App</a>|Le Monde delivers realtime news alerts, throughout the day, powered by node-apn.

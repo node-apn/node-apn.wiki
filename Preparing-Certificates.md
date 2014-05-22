@@ -1,4 +1,4 @@
-After requesting the certificate from Apple, export your private key as a .p12 file and download the .cer file from the iOS Provisioning Portal.
+After requesting the certificate from Apple, export your private key as a .p12 file and download the .cer file (usually named aps_production.cer or aps_development.cer) from the iOS Provisioning Portal.
 
 Now, in the directory containing cert.cer and key.p12 execute the following commands to generate your .pem files:
 

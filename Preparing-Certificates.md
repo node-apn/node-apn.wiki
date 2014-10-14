@@ -1,6 +1,8 @@
-After requesting the certificate from Apple, export your private key as a .p12 file and download the .cer file (usually named aps_production.cer or aps_development.cer) from the iOS Provisioning Portal.
+After requesting the certificate from Apple, download the .cer file (usually named aps_production.cer or aps_development.cer) from the iOS Provisioning Portal, save in a clean directory, and import it into you Keychain Access.
 
-Now, in the directory containing cert.cer and key.p12 execute the following commands to generate your .pem files:
+It should now appear in the keyring under the "Certificates" category, as `Apple {Production|Development} IOS Push Services`. Inside the the certificate you should see a private key (only when filtering the "Certificates" category). Export this private key as a .p12 file.
+
+Now, in the directory containing cert.cer and key.p12, execute the following commands to generate your .pem files:
 
 	$ openssl x509 -in cert.cer -inform DER -outform PEM -out cert.pem
 	$ openssl pkcs12 -in key.p12 -out key.pem -nodes

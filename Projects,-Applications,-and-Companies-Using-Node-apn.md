@@ -6,8 +6,9 @@ App|Link|Notes
 ---|----|-----
 1-2-3 Tanken|<a href="http://www.123tanken.de/" target="_blank"><img src="http://upload.wikimedia.org/wikipedia/commons/thumb/2/25/External.svg/600px-External.svg.png" width="12px" height="12px"/>&nbsp;123tanken.de/</a>|Gas price/fuel price app for Germany.
 Hop|<a href="http://gethop.com" target="_blank"><img src="http://upload.wikimedia.org/wikipedia/commons/thumb/2/25/External.svg/600px-External.svg.png" width="12px" height="12px"/>&nbsp;gethop.com/</a>|Hop makes your email effortless and natural, just like real conversation.
-The BeatBlaster|<a href="http://www.beatblaster.com/" target="_blank"><img src="http://upload.wikimedia.org/wikipedia/commons/thumb/2/25/External.svg/600px-External.svg.png" width="12px" height="12px"/>&nbsp;beatblaster.com/</a>|Turning your iPad into a Hi-Fi Sound System.
+The BeatBlaster|<img src="http://upload.wikimedia.org/wikipedia/commons/thumb/2/25/External.svg/600px-External.svg.png" width="12px" height="12px"/>&nbsp;beatblaster.com/</a>|Turning your iPad into a Hi-Fi Sound System.
 Twitterrific|<a href="http://twitterrific.com/ios" target="_blank"><img src="http://upload.wikimedia.org/wikipedia/commons/thumb/2/25/External.svg/600px-External.svg.png" width="12px" height="12px"/>&nbsp;twitterrific.com/</a>|A simply beautiful way to tweet, introduced push notifications in version 5.2.
+Pine | <a href="https://pinehq.com/" target="_blank"><img src="http://upload.wikimedia.org/wikipedia/commons/thumb/2/25/External.svg/600px-External.svg.png" width="12px" height="12px"/>&nbsp;pinehq.com/</a>| Your daily check-in
 
 ## Projects
 

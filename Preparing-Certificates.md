@@ -7,6 +7,11 @@ Now, in the directory containing cert.cer and key.p12, execute the following com
 	$ openssl x509 -in cert.cer -inform DER -outform PEM -out cert.pem
 	$ openssl pkcs12 -in key.p12 -out key.pem -nodes
 	
+Test certificates:
+
+	$ openssl s_client -connect gateway.sandbox.push.apple.com:2195 -cert cert.pem -key key.pem # sandbox
+	$ openssl s_client -connect gateway.push.apple.com:2195 -cert cert.pem -key key.pem # production
+
 If you are using a development certificate you may wish to name them differently to enable fast switching between development and production. The filenames are configurable within the module options, so feel free to name them something more appropriate.
 
 It is also possible to supply a PFX (PFX/PKCS12) package containing your certificate, key and any relevant CA certificates. The method to accomplish this is left as an exercise to the reader. It should be possible to select the relevant items in "Keychain Access" and use the export option with ".p12" format.

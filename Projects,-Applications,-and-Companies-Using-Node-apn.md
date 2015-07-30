@@ -5,6 +5,7 @@ If you have a project or application that uses node-apn, please add it to the ap
 App|Link|Notes
 ---|----|-----
 1-2-3 Tanken|<a href="http://www.123tanken.de/" target="_blank"><img src="http://upload.wikimedia.org/wikipedia/commons/thumb/2/25/External.svg/600px-External.svg.png" width="12px" height="12px"/>&nbsp;123tanken.de/</a>|Gas price/fuel price app for Germany.
+eeedo|<a href="http://eee.do" target="_blank"><img src='http://upload.wikimedia.org/wikipedia/commons/thumb/2/25/External.svg/600px-External.svg.png' width='12px' height='12px'/>&nbsp;eee.do</a>|Combine social task management, communication and files in enterprise social network platform to easify daily work.
 Hop|<a href="http://gethop.com" target="_blank"><img src="http://upload.wikimedia.org/wikipedia/commons/thumb/2/25/External.svg/600px-External.svg.png" width="12px" height="12px"/>&nbsp;gethop.com/</a>|Hop makes your email effortless and natural, just like real conversation.
 The BeatBlaster|<img src="http://upload.wikimedia.org/wikipedia/commons/thumb/2/25/External.svg/600px-External.svg.png" width="12px" height="12px"/>&nbsp;beatblaster.com/</a>|Turning your iPad into a Hi-Fi Sound System.
 Twitterrific|<a href="http://twitterrific.com/ios" target="_blank"><img src="http://upload.wikimedia.org/wikipedia/commons/thumb/2/25/External.svg/600px-External.svg.png" width="12px" height="12px"/>&nbsp;twitterrific.com/</a>|A simply beautiful way to tweet, introduced push notifications in version 5.2.
@@ -22,5 +23,6 @@ push-notify|<a href="https://github.com/neoziro/push-notify" target="_blank"><im
 
 Company|Link|Notes
 -------|----|-----
+eeedo|<a href="http://eee.do" target="_blank"><img src='http://upload.wikimedia.org/wikipedia/commons/thumb/2/25/External.svg/600px-External.svg.png' width='12px' height='12px'/>&nbsp;eee.do</a>|Combine social task management, communication and files in enterprise social network platform to easify daily work.
 Microsoft|<a href="http://azure.microsoft.com/en-us/develop/mobile/" target="_blank"><img src="http://upload.wikimedia.org/wikipedia/commons/thumb/2/25/External.svg/600px-External.svg.png" width="12px" height="12px"/>&nbsp;Azure Mobile Services</a>|Uses node-apn to enable sending push notifications from a Mobile Services hosted backend.
 Le Monde|<a href="http://www.lemonde.fr/iphone/" target="_blank"><img src="http://upload.wikimedia.org/wikipedia/commons/thumb/2/25/External.svg/600px-External.svg.png" width="12px" height="12px"/>&nbsp; Le Monde iPhone App</a>|Le Monde delivers realtime news alerts, throughout the day, powered by node-apn.

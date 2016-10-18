@@ -10,7 +10,7 @@ Hop|<a href="http://gethop.com" target="_blank"><img src="http://upload.wikimedi
 The BeatBlaster|<img src="http://upload.wikimedia.org/wikipedia/commons/thumb/2/25/External.svg/600px-External.svg.png" width="12px" height="12px"/>&nbsp;beatblaster.com/</a>|Turning your iPad into a Hi-Fi Sound System.
 Twitterrific|<a href="http://twitterrific.com/ios" target="_blank"><img src="http://upload.wikimedia.org/wikipedia/commons/thumb/2/25/External.svg/600px-External.svg.png" width="12px" height="12px"/>&nbsp;twitterrific.com/</a>|A simply beautiful way to tweet, introduced push notifications in version 5.2.
 Pine | <a href="https://pinehq.com/" target="_blank"><img src="http://upload.wikimedia.org/wikipedia/commons/thumb/2/25/External.svg/600px-External.svg.png" width="12px" height="12px"/>&nbsp;pinehq.com/</a>| Your daily check-in
-Dealers Solution | <a href="https://itunes.apple.com/us/app/dealers-solution/id1079658875?mt=8" target="_blank"><img src="http://upload.wikimedia.org/wikipedia/commons/thumb/2/25/External.svg/600px-External.svg.png" width="12px" height="12px"/>&nbsp;dealerssolution.com</a>|  Mobile auction exclusively for car dealers.
+Dealers Solution(Live Acution) | <a href="https://itunes.apple.com/us/app/dealers-solution/id1079658875?mt=8" target="_blank"><img src="http://upload.wikimedia.org/wikipedia/commons/thumb/2/25/External.svg/600px-External.svg.png" width="12px" height="12px"/>&nbsp;dealerssolution.com</a>|  Mobile auction exclusively for car dealers.
 
 
 ## Projects

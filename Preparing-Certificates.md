@@ -1,3 +1,7 @@
+**apparently these certificates are no longer the preferred way to connect. consider [using tokens](https://github.com/node-apn/node-apn/blob/master/doc/apn.markdown#provider) instead**
+
+***
+
 After requesting the certificate from Apple, download the `.cer` file (usually named `aps_production.cer` or `aps_development.cer`) from the iOS Provisioning Portal, save in a clean directory, and import it into Keychain Access.
 
 It should now appear in the keyring under the "Certificates" category, as `

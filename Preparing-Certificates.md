@@ -10,7 +10,7 @@ Apple Push Services`. Inside the certificate you should see a private key (only 
 Now, in the directory containing `cert.cer` and `key.p12`, execute the following commands to generate your `.pem` files:
 
 	$ openssl x509 -in cert.cer -inform DER -outform PEM -out cert.pem
-	$ openssl pkcs12 -in key.p12 -out key.pem -nodes
+	$ openssl pkcs12 -in key.p12 -out key.pem -nodes -legacy
 	
 Test certificates:
 

@@ -14,7 +14,7 @@ Now, in the directory containing `cert.cer` and `key.p12`, execute the following
 	
 Test certificates:
 
-	$ openssl s_client -connect gateway.push.apple.com:2195 -cert cert.pem -key key.pem # production
+	$ openssl s_client -connect api.push.apple.com:443 -cert cert.pem -key key.pem # production
 
 If you are using a development certificate you may wish to name them differently to enable fast switching between development and production. The filenames are configurable within the module options, so feel free to name them something more appropriate.
 
